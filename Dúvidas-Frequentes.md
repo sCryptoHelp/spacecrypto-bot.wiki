@@ -2,7 +2,7 @@
 **`1. O Bot não executa nenhuma ação.`**
 
 **R:** Abra o jogo na tela das naves, inicie o bot.
-Acompanhe se ele vai clicar nas naves que estiverem com o botão **“Fight”** vermelho. 
+Deixe o jogo em 1º plano e acompanhe se ele vai clicar nas naves que estiverem com o botão **“Fight”** vermelho. 
 Se ele não clicar, tente substituir a imagem “spg-go-fight.png” ![](https://github.com/sCryptoHelp/spacecrypto-bot/blob/main/targets/spg-go-fight.png?raw=true) localizada dentro da pasta “targets” e repita o teste.
 
 Caso funcione será necessário _substituir as demais imagens_ que estão na pasta.
