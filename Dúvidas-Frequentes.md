@@ -15,24 +15,14 @@
 
 [R: Acesse o arquivo, Leia-mais...](https://github.com/sCryptoHelp/spacecrypto-bot/wiki/3.-Como-fa%C3%A7o-para-limitar-at%C3%A9-qual-Boss(Wave)-o-bot-deve-ir%3F)
 
-**`4. Consigo configurar para o Bot reiniciar o jogo de tempos em tempo?`**
+**`4. Consigo configurar para o Bot reiniciar o jogo de tempo em tempo?`**
 
-**R:** Sim, acesse o arquivo config.yaml
-
-Informe no parâmetro “time_restart_game:” o tempo desejado em minutos para o Bot reiniciar o Jogo.
+[R: Sim, Leia-mais...](https://github.com/sCryptoHelp/spacecrypto-bot/wiki/4.-Consigo-configurar-para-o-Bot-reiniciar-o-jogo-de-tempos-em-tempo%3F)
 
 **`5. Consigo configurar para o Bot só enviar as Naves FULL (Vida no maximo)?`**
 
-**R:** Sim, acesse o arquivo config.yaml
-
-Mode o parametro **"send_space_only_full"** para **True**
+[R: Sim, Leia-mais...](https://github.com/sCryptoHelp/spacecrypto-bot/wiki/5.-Consigo-configurar-para-o-Bot-s%C3%B3-enviar-as-Naves-FULL-(Vida-no-maximo)%3F)
 
 **`6. Consigo configurar para o Bot enviar para Luta(Wave) mesmo com time incompleto?`**
 
-**R:** Sim, acesse o arquivo config.yaml
-
-Mode o parametro **"send_incomplete_team"** para **True**
-
-Informe no parametro **"send_space_min"** a quantidade minima de naves que o bot deve tentar selecionar.
-
-Informe no parametro **"qtd_check_reloadSpacheship"** quantas vezes o bot vai tentar atigir o maximo de naves. Esse valor quando atingido, se o minimo de naves configurada no send_space_min ja estiver Ok o bot vai iniciar a Luta.
+[R: Sim, Leia-mais...](https://github.com/sCryptoHelp/spacecrypto-bot/wiki/6.-Consigo-configurar-para-o-Bot-enviar-para-Luta(Wave)-mesmo-com-time-incompleto%3F)
