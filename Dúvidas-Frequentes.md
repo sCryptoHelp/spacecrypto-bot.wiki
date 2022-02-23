@@ -31,3 +31,7 @@
 **`7. É possivel Rodar MultAccount?`**
 
 [R: Leia-mais...](https://github.com/sCryptoHelp/spacecrypto-bot/wiki/7.-%C3%89-possivel-Rodar-MultAccount%3F)
+
+**`8. Funciona em Linux?`**
+
+[R: Sim, Leia-mais...](https://github.com/sCryptoHelp/spacecrypto-bot/wiki/8.-Funciona-em-Linux%3F)
